@@ -1,0 +1,12 @@
+use shanib;
+create table Employee(Employee int,EmployeeName varchar(50),Age int,Gender varchar(10),Department varchar(30),Salary decimal(10,2),JoiningDate date,Email varchar(100));
+insert into employee values(101,"shemil",25,"Male","IT",3500000,"2024-01-15","shemil@gmail.com");
+insert into employee values(102,"Shibila",24,"Female","HR",2800000,"2024-03-10","shibila@gmail.com");
+insert into employee values(103,"Fuaad",26,"Male","Finance",4200000,"2023-06-20","fuaad@gmail.com");
+insert into employee values(104,"Ziya",23,"Female","IT",5000000,"2022-11-05","ziya@gmail.com");
+insert into employee values(105,"Anchana",24,"Female","Marketing",3200000,"2023-02-12","anchana@gmail.com");
+insert into employee values(106,"Hajira",25,"Female","Sales",3800000,"2024-02-25","hajira@gmail.com");
+select*from employee;
+desc employee;
+alter table employee add primary key(Employee);
+alter table employee add constraint unique_no unique(Email);

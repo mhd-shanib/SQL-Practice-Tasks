@@ -1,0 +1,18 @@
+use shanib;
+show tables;
+select*from sales;
+desc sales;
+alter table sales modify column quantity int;
+alter table sales modify column orderdate date;
+select product,totalamount from sales;
+select * from sales where totalamount>20000;
+select * from sales where product="laptop";
+select sum(totalamount) as Total from sales;
+select avg(totalamount) from sales;
+select count(*) from sales;
+select max(quantity) from sales;
+select min(quantity) from sales;
+select product,quantity from sales order by quantity desc;
+select product,sum(totalamount) from sales group by product;
+select customer,avg(totalamount) as AverageAmount from sales group by customer;
+select product,sum(quantity) as TotalQuantity from sales group by product order by totalquantity asc;

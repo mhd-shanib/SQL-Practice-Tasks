@@ -1,0 +1,13 @@
+use shanib;
+create table Employee(Employee int,EmployeeName varchar(50),Age int,Gender varchar(10),Department varchar(30),Salary decimal(10,2),JoiningDate date,Email varchar(100));
+insert into employee values(101,"shemil",25,"Male","IT",35000,"2024-01-15","shemil@gmail.com");
+insert into employee values(102,"Shibila",24,"Female","HR",28000,"2024-03-10","shibila@gmail.com");
+insert into employee values(103,"Fuaad",26,"Male","Finance",42000,"2023-06-20","fuaad@gmail.com");
+insert into employee values(104,"Ziya",23,"Female","IT",50000,"2022-11-05","ziya@gmail.com");
+insert into employee values(105,"Anchana",24,"Female","Marketing",32000,"2023-02-12","anchana@gmail.com");
+insert into employee values(106,"Hajira",25,"Female","Sales",38000,"2024-02-25","hajira@gmail.com");
+select*from employee;
+desc employee;
+update employee set salary=40000 where Employee=101;
+delete from employee where employee=106;
+drop table employee;

@@ -1,0 +1,13 @@
+use shanib;
+create table customer(customer_id int primary key,customer_name varchar(50));
+create table order1(order_id int ,customer_name varchar(50),customer_id int ,foreign key(customer_id) references customer(customer_id));
+insert into customer values(106,"Rinza");
+insert into order1 values(1015,"Tab",105);
+select *from customer;
+select*from order1;
+desc order1;
+desc customer;
+alter table customer rename column customer_name to Customer_Name;
+select order1.order_id,customer.customer_name from customer inner join order1 on order1.customer_id=customer.customer_id;
+select order1.order_id,customer.customer_name from customer left join order1 on order1.customer_id=customer.customer_id union select order1.order_id,customer.customer_name from customer left join order1 on order1.customer_id=customer.customer_id;
+select *from customer cross join order1 ;

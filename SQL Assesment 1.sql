@@ -1,0 +1,15 @@
+create database EXAM;
+use EXAM;
+create table Employee(EmployeeID int primary key,EmployeeName varchar(50) not null,Age int,Email varchar(50) unique,Department varchar(50) default "Data Analytics",Salary int not null);
+desc employee;
+insert into employee (EmployeeID,EmployeeName,Age,Email,Salary)values(101,"Fuaad",26,"fuaad@gmail.com",42000);
+insert into employee (EmployeeID,EmployeeName,Age,Email,Salary)values(102,"Ziya",23,"ziya@gmail.com",50000);
+insert into employee (EmployeeID,EmployeeName,Age,Email,Salary)values(103,"Anchana",24,"anchana@gmail.com",32000);
+insert into employee (EmployeeID,EmployeeName,Age,Email,Salary)values(104,"Hajira",25,"hajira@gmail.com",38000);
+select*from employee;
+select*from ElectronicsSales;
+select*from ElectronicsSales order by totalamount desc;
+select product,sum(totalamount) as TotalRevenue from ElectronicsSales group by product;
+select product,sum(totalamount) as TotalRevenue from ElectronicsSales group by product order by totalrevenue desc;
+select city,avg(totalamount) as AvgSales from ElectronicsSales group by city;
+select customer,sum(totalamount) as TotalSpending from ElectronicsSales group by customer order by totalspending desc;
